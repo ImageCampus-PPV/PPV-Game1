@@ -7,9 +7,9 @@ public class ForceEntityRegistry : MonoBehaviour
 
     private void Awake()
     {
-        foreach (GreenAbyss.Entities.BaseEntity entity in GetComponents<GreenAbyss.Entities.BaseEntity>())
-            EntityFactory.RegisterEntity(entity);
+        //foreach (GreenAbyss.Entities.BaseEntity entity in GetComponents<GreenAbyss.Entities.BaseEntity>())
+        //    EntityFactory.RegisterEntity(entity);
 
-        Destroy(this);
+        //Destroy(this);
     }
 }
