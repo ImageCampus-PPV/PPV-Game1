@@ -8,12 +8,15 @@ public class HealthBar : MonoBehaviour
     [SerializeField] private DamageableEntity _damageableEntity;
     [SerializeField] private Slider _healthBar;
     [SerializeField] private float _defaultFullHealth = 100f;
-    private EventBus EventBus => ServiceProvider.Instance.ContainsService<EventBus>()? ServiceProvider.Instance.GetService<EventBus>() : null;
+    private EventBus EventBus => ServiceProvider.Instance.ContainsService<EventBus>() ? ServiceProvider.Instance.GetService<EventBus>() : null;
 
     private void Awake()
     {
         if (_healthBar == null)
             Debug.LogError("No slider provided to health bar");
+
+        if (EventBus == null)
+            return;
 
         EventBus.Subscribe<OnHealthChange>(UpdateHealthbar);
         _healthBar.maxValue = _defaultFullHealth;
@@ -36,7 +39,7 @@ public class HealthBar : MonoBehaviour
         {
             Debug.LogError("No damageable entity to update health");
             return;
-        }    
+        }
 
         if (onHealthChange.entityAffectedID != _damageableEntity.ID)
         {

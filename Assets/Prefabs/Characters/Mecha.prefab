@@ -333,7 +333,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3288637428352067916}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 118200faab3325e4d8e1de10a80c86c4, type: 3}
   m_Name: 
@@ -348,7 +348,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3288637428352067916}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: eba7278b21fe44849a6184e107625b93, type: 3}
   m_Name: 
@@ -363,12 +363,14 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3288637428352067916}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 178a4d2480806fd4d85ad92cf835d3e7, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Mecha
   maxHealth: 100
+  _animator: {fileID: 8336204759614702674}
+  _body: {fileID: 2688660914508176936}
   _coyoteTime: 0.12
   _groundCheck: {fileID: 5234064675125401376}
   _groundCheckRadius: 0.3
@@ -768,5 +770,10 @@ PrefabInstance:
 --- !u!4 &2688660914508176936 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 2065336593148347675, guid: 5a62697e690c3964ab467bb1693c2ad6, type: 3}
+  m_PrefabInstance: {fileID: 4177517923793214259}
+  m_PrefabAsset: {fileID: 0}
+--- !u!95 &8336204759614702674 stripped
+Animator:
+  m_CorrespondingSourceObject: {fileID: 5352985987175997281, guid: 5a62697e690c3964ab467bb1693c2ad6, type: 3}
   m_PrefabInstance: {fileID: 4177517923793214259}
   m_PrefabAsset: {fileID: 0}
