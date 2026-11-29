@@ -274,6 +274,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 373251254945325098, guid: 0a3652893509f4348b9e49dc60dda2ca, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3139223134078870973, guid: 0a3652893509f4348b9e49dc60dda2ca, type: 3}
       propertyPath: m_LocalPosition.x
       value: -12.15
@@ -312,6 +316,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3139223134078870973, guid: 0a3652893509f4348b9e49dc60dda2ca, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4331537271106588568, guid: 0a3652893509f4348b9e49dc60dda2ca, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6879322218173624693, guid: 0a3652893509f4348b9e49dc60dda2ca, type: 3}
@@ -3421,7 +3429,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1738473869}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: bd0141621a7f4b0418bf3d7d6b96a59d, type: 3}
   m_Name: 
@@ -3961,6 +3969,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 373251254945325098, guid: 0a3652893509f4348b9e49dc60dda2ca, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3139223134078870973, guid: 0a3652893509f4348b9e49dc60dda2ca, type: 3}
       propertyPath: m_LocalPosition.x
       value: 11.23
@@ -3999,6 +4011,10 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3139223134078870973, guid: 0a3652893509f4348b9e49dc60dda2ca, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4331537271106588568, guid: 0a3652893509f4348b9e49dc60dda2ca, type: 3}
+      propertyPath: m_Enabled
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 6879322218173624693, guid: 0a3652893509f4348b9e49dc60dda2ca, type: 3}

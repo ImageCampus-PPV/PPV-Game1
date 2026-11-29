@@ -270,7 +270,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 971430169}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: e59f33079ae8ae747967e3eab4153f41, type: 3}
   m_Name: 
@@ -665,6 +665,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 6143103904898860310, guid: 3db4529999d75884db40027f7abe317b, type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 6190242270054806204, guid: 3db4529999d75884db40027f7abe317b, type: 3}
       propertyPath: m_AnchorMax.y
       value: 1
@@ -818,7 +822,7 @@ MonoBehaviour:
   m_PrefabInstance: {fileID: 1885080423}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 0}
-  m_Enabled: 1
+  m_Enabled: 0
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 76109dc58dd287c4b9e5be643343f75c, type: 3}
   m_Name: 
