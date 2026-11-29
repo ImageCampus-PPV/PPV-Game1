@@ -255,7 +255,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 971430171}
-  - component: {fileID: 971430170}
   m_Layer: 0
   m_Name: Main
   m_TagString: Untagged
@@ -263,29 +262,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &971430170
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 971430169}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: e59f33079ae8ae747967e3eab4153f41, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Main
-  _gamePlayScene:
-    sceneAsset: {fileID: 102900000, guid: a7cc1e67f845d4c45a34cfe181abcb72, type: 3}
-    <Index>k__BackingField: 3
-    <Name>k__BackingField: GameplayScene
-  _bootScene:
-    sceneAsset: {fileID: 102900000, guid: 7dd1ab8e8aee08944bbcb74b6ea8396e, type: 3}
-    <Index>k__BackingField: 0
-    <Name>k__BackingField: BootScene
-  _gameCanvas: {fileID: 1885080424}
-  _prefabsRegistry: {fileID: 11400000, guid: 3eb4b2e4b1d8efb40848f913fc3fb867, type: 2}
-  _lostGO: {fileID: 8196962036637999025, guid: 7755e79e1e68cd2418aeac0b806a57af, type: 3}
 --- !u!4 &971430171
 Transform:
   m_ObjectHideFlags: 0
@@ -816,17 +792,6 @@ PrefabInstance:
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 3db4529999d75884db40027f7abe317b, type: 3}
---- !u!114 &1885080424 stripped
-MonoBehaviour:
-  m_CorrespondingSourceObject: {fileID: 6143103904898860310, guid: 3db4529999d75884db40027f7abe317b, type: 3}
-  m_PrefabInstance: {fileID: 1885080423}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 0
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 76109dc58dd287c4b9e5be643343f75c, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: '::'
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
