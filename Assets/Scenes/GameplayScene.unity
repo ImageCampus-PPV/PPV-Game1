@@ -2153,6 +2153,22 @@ PrefabInstance:
       propertyPath: m_Name
       value: Art
       objectReference: {fileID: 0}
+    - target: {fileID: 4054206642702727085, guid: 0b6a4cf6181da4c4dae2caf7bac20702, type: 3}
+      propertyPath: m_LocalScale.x
+      value: 3.6
+      objectReference: {fileID: 0}
+    - target: {fileID: 4054206642702727085, guid: 0b6a4cf6181da4c4dae2caf7bac20702, type: 3}
+      propertyPath: m_LocalScale.z
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 4054206642702727085, guid: 0b6a4cf6181da4c4dae2caf7bac20702, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 4054206642702727085, guid: 0b6a4cf6181da4c4dae2caf7bac20702, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4083083759521264068, guid: 0b6a4cf6181da4c4dae2caf7bac20702, type: 3}
       propertyPath: m_LocalPosition.x
       value: -0.34
