@@ -44,7 +44,7 @@ Material:
   - SHADOWCASTER
   - DepthOnly
   - MOTIONVECTORS
-  m_LockedProperties: _BumpMap _BumpScale
+  m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
     m_TexEnvs:
