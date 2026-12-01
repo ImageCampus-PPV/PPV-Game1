@@ -100,7 +100,7 @@ Material:
     - _EmissionPower: 1
     - _EnvironmentReflections: 1
     - _FalloffAmount: 0.02
-    - _FresnelSize: 0.15
+    - _FresnelSize: 0.01
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
